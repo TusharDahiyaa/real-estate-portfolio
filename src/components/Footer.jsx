@@ -12,10 +12,16 @@ export default function Footer() {
 
           {/* RIGHT */}
           <div className="flex gap-6 text-sm">
-            <a href="#" className="text-muted hover:text-primary transition">
+            <a
+              href="https://www.linkedin.com/in/tushardahiya"
+              className="text-muted hover:text-primary transition"
+            >
               LinkedIn
             </a>
-            <a href="#" className="text-muted hover:text-primary transition">
+            <a
+              href="https://github.com/TusharDahiyaa"
+              className="text-muted hover:text-primary transition"
+            >
               GitHub
             </a>
             <a
